@@ -213,7 +213,7 @@ footer:
   vertical-align: middle
   recto:
     left:
-      content: "image:img/perceval-logo-horizontal.svg[pdfwidth=3cm]"
+      content: "image:img/perceval-logo-horizontal-signature.svg[pdfwidth=4cm]"
     center:
       content: ""
     right:

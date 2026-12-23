@@ -31,8 +31,8 @@ theme-asciidoc/
     │   └── Perceval_Croix/       # Croix du logo, pour les puces et cases à cocher
     └── img/
         ├── couverture-perceval.svg           # Fond de couverture (logo inclus)
-        ├── perceval-logo-horizontal.svg      # Pied de page
-        └── perceval-logo-horizontal-sombre.svg
+        ├── perceval-logo-horizontal-signature.svg   # Pied de page
+        └── perceval-logo-horizontal-signature-sombre.svg
 ```
 
 ## Générer un PDF
